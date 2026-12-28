@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Royal Black Pearl – Vorschau</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="Entwurf einer Seite für Royal Black Pearl von Mila d'Opiz, gebaut von Tomstone Company TV. Einstieg mit Film einer Perlmuschel in der Lagune, die drei Produkte der Linie, Herkunft Tahiti und St. Gallen seit 1938, Deutsch, Englisch, Französisch, Spanisch und Chinesisch. Nichts bestellbar.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#fbf7f1; --white:#ffffff; --ink:#14110f; --soft:#6b625b; --line:#e4dcd1; --sand:#f1e8dc; --pearl:#3f5f66; --glow:#e9b996;
+  --display:"Cormorant Garamond",Georgia,serif; --body:"Jost","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(26px,env(safe-area-inset-left,0px));padding-right:max(26px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(3.2rem,8vw,7.4rem)}
+h2{font-size:clamp(2.5rem,5.4vw,4.8rem)}
+h3{font-size:clamp(1.8rem,2.6vw,2.3rem);line-height:1.1}
+.eyebrow{font-size:14px;letter-spacing:.32em;text-transform:uppercase;font-weight:500}
+a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+.zh h1,.zh h2,.zh h3,.zh .together figcaption,.zh .minerals{font-family:"Songti SC","Noto Serif SC","Source Han Serif SC",SimSun,serif;letter-spacing:.02em;line-height:1.2}
+.zh .hero-body h1 em{font-style:normal}
+.zh .cta,.zh .nav-links,.zh .fact .eyebrow{letter-spacing:.12em}
+.preview{background:var(--ink);color:#fff;font-size:14px;text-align:center;padding-block:9px}
+
+/* hero */
+.hero{position:relative;min-height:min(94vh,900px);display:flex;flex-direction:column;overflow:hidden;background:#bfe3e6;color:var(--ink)}
+.hero .film{position:absolute;top:0;left:0;width:116%;max-width:none;height:100%;object-fit:cover;object-position:50% 60%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,247,241,.92) 0,rgba(251,247,241,.62) 30%,rgba(251,247,241,0) 56%),linear-gradient(180deg,rgba(251,247,241,.7) 0,rgba(251,247,241,0) 20%)}
+.hero>.wrap{position:relative;z-index:2;width:100%}
+.nav{display:flex;align-items:center;justify-content:space-between;padding-block:24px;gap:20px}
+.mark{font-family:var(--body);font-weight:500;font-size:1.15rem;letter-spacing:.3em;text-decoration:none;white-space:nowrap}
+.nav-right{display:flex;align-items:center;gap:30px}
+.nav-links{display:flex;gap:30px;font-size:15px;letter-spacing:.14em;text-transform:uppercase}
+.nav-links a{text-decoration:none}
+.nav-links a:hover{text-decoration:underline;text-underline-offset:6px}
+.langs{display:flex;border:1px solid var(--ink)}
+.langs button{font:500 13px var(--body);letter-spacing:.12em;border:0;background:none;color:var(--ink);padding:8px 13px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.hero-body{flex:1;display:flex;align-items:center;padding-block:30px 100px}
+.hero-body .eyebrow{margin-bottom:26px}
+.hero-body h1{margin-bottom:30px}
+.hero-body h1 em{font-style:italic}
+.lede{font-size:clamp(1.15rem,1.6vw,1.4rem);max-width:31ch;margin-bottom:38px}
+.cta{display:inline-block;background:var(--ink);color:#fff;font:500 15px var(--body);letter-spacing:.2em;text-transform:uppercase;padding:20px 34px;text-decoration:none;border:1px solid var(--ink)}
+.cta:hover{background:#2c2622}
+.cta.ghost{background:none;color:var(--ink)}
+
+/* three words */
+.trio-facts{padding-block:100px 90px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.fact{padding:34px 40px 0 0;min-width:0}
+.fact+.fact{padding-left:40px;border-left:1px solid var(--line)}
+.fact .eyebrow{color:var(--pearl);margin-bottom:16px}
+.fact h3{margin-bottom:12px}
+.fact p{color:var(--soft);font-size:17.5px}
+
+/* full-bleed photo with words */
+.band{position:relative;overflow:hidden;min-height:min(84vh,780px);display:flex;align-items:center;color:#fff;background:#3a2c22}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,17,15,.72) 0,rgba(20,17,15,.3) 42%,rgba(20,17,15,0) 66%)}
+.band.right::after{background:linear-gradient(270deg,rgba(20,17,15,.72) 0,rgba(20,17,15,.3) 42%,rgba(20,17,15,0) 66%)}
+.band .wrap{position:relative;z-index:2;width:100%;display:flex}
+.band.right .wrap{justify-content:flex-end}
+.band-txt{max-width:440px;padding-block:80px}
+.band-txt p{margin-top:20px;font-size:1.15rem;color:#f3ece4}
+.band.smile img{object-position:70% 30%}
+
+/* origin */
+.origin{padding-block:120px}
+.origin-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.origin img{width:100%;aspect-ratio:16/10.5;object-fit:cover}
+.origin .eyebrow{color:var(--pearl);margin-bottom:20px}
+.origin h2{margin-bottom:26px}
+.origin p{color:var(--soft);margin-bottom:16px;max-width:44ch}
+.minerals{display:flex;gap:34px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line);font-family:var(--display);font-size:1.7rem}
+
+/* ritual */
+.ritual{background:var(--white);padding-block:120px 110px}
+.ritual-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:64px}
+.ritual-head p{color:var(--soft);max-width:36ch}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-block:1px solid var(--ink)}
+.step{padding:38px 34px 42px;min-width:0;display:flex;flex-direction:column}
+.step+.step{border-left:1px solid var(--line)}
+.num{font-family:var(--display);font-size:5rem;line-height:.9;margin-bottom:22px;color:var(--pearl)}
+.step h3{margin-bottom:6px}
+.size{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-bottom:18px}
+.step p{font-size:17px;color:var(--soft);margin-bottom:22px}
+.when{font-size:15px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.products{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:80px}
+.products img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff}
+.products figure{margin:0}
+.products figcaption{text-align:center;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin-top:6px}
+
+/* texture strip */
+.texture{position:relative;overflow:hidden;background:#000;color:#fff;min-height:min(70vh,640px);display:flex;align-items:center}
+.texture img{position:absolute;right:0;top:0;width:68%;height:100%;object-fit:cover}
+.texture::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 0,#000 30%,rgba(0,0,0,0) 62%)}
+.texture .wrap{position:relative;z-index:2;width:100%}
+.texture h2{max-width:11ch}
+.texture p{max-width:34ch;margin-top:22px;color:#e9e2da;font-size:1.15rem}
+
+/* house */
+.house{position:relative;overflow:hidden;color:#fff;background:#6a3f45}
+.house img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.house::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,17,15,.7) 0,rgba(20,17,15,.28) 52%,rgba(20,17,15,0) 100%)}
+.house .wrap{position:relative;z-index:2;padding-block:150px}
+.year{font-family:var(--display);font-size:clamp(6rem,15vw,13rem);line-height:.82;color:var(--glow)}
+.house h2{margin:22px 0 26px}
+.house p{max-width:42ch;margin-bottom:14px;font-size:1.15rem;color:#f6efe8}
+
+/* together */
+.together{padding-block:120px}
+.together-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.together figure{margin:0;position:relative;overflow:hidden}
+.together img{width:100%;aspect-ratio:4/4.6;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.together figure:hover img{transform:scale(1.04)}
+.together figcaption{font-family:var(--display);font-size:1.9rem;margin-top:18px}
+.together-head{margin-bottom:54px;max-width:16ch}
+
+/* shop */
+.shop{background:var(--sand);padding-block:110px}
+.shop-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.shop h2{margin-bottom:22px}
+.shop p{color:var(--soft);max-width:40ch;margin-bottom:14px}
+.rows{border-top:1px solid var(--ink)}
+.row{display:flex;justify-content:space-between;gap:20px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row b{font-family:var(--display);font-weight:400;font-size:1.7rem}
+.row span{font-size:15px;color:var(--soft);text-align:right}
+.shop-foot{margin-top:34px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.soon{opacity:.55}
+
+footer{background:var(--ink);color:#fff;padding-block:60px 46px}
+footer p{font-size:15px;color:#bdb3aa;max-width:62ch;margin-top:16px}
+
+.rise{transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rise.wait{opacity:.001;transform:translateY(26px)}
+@media (prefers-reduced-motion:reduce){.js .rise.wait{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+@media (max-width:900px){
+  body{font-size:18px}
+  .nav-links{display:none}
+  .nav{flex-wrap:wrap;row-gap:14px}
+  .langs button{padding:8px 10px}
+  .hero{min-height:860px;background:var(--paper)}
+  .hero .film{top:auto;bottom:0;width:100%;height:46%;object-position:60% 62%}
+  .hero::after{background:linear-gradient(180deg,var(--paper) 0,var(--paper) 53%,rgba(251,247,241,0) 62%)}
+  .hero-body{align-items:flex-start;padding-block:20px 420px}
+  .trio-facts{padding-block:70px 60px}
+  .facts{grid-template-columns:1fr}
+  .fact,.fact+.fact{padding:28px 0;border-left:0}
+  .fact+.fact{border-top:1px solid var(--line)}
+  .band{min-height:600px;align-items:flex-end}
+  .band::after,.band.right::after{background:linear-gradient(0deg,rgba(20,17,15,.82) 0,rgba(20,17,15,0) 58%)}
+  .band-txt{padding-block:44px}
+  .band.smile img{object-position:74% 20%}
+  .origin,.ritual,.together{padding-block:84px}
+  .origin-grid,.shop-grid,.products{grid-template-columns:1fr;gap:40px}
+  .ritual-head{display:block;margin-bottom:40px}
+  .ritual-head h2{margin-bottom:18px}
+  .steps{grid-template-columns:1fr}
+  .step+.step{border-left:0;border-top:1px solid var(--line)}
+  .texture{min-height:620px;align-items:flex-end}
+  .texture img{width:100%;height:60%}
+  .texture::after{background:linear-gradient(0deg,#000 0,#000 40%,rgba(0,0,0,0) 70%)}
+  .texture .wrap{padding-block:50px}
+  .house .wrap{padding-block:100px}
+  .together-grid{grid-template-columns:1fr;gap:40px}
+  .together img{aspect-ratio:4/3.4}
+  .shop{padding-block:84px}
+  .row{display:block}
+  .row span{display:block;text-align:left;margin-top:4px}
+}
+@media (max-width:520px){
+  .wrap{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+  .mark{font-size:1rem;letter-spacing:.24em}
+  .cta{display:block;text-align:center}
+  .minerals{gap:22px;font-size:1.45rem}
+}
+</style>
+</head>
+<body>
+
+<div class="preview"><div class="wrap" data-i18n="preview">Entwurf von Tomstone Company TV. Nicht die offizielle Seite von Mila d'Opiz. Hier kann nichts bestellt werden.</div></div>
+
+<header class="hero" id="top">
+  <video class="film" autoplay muted loop playsinline poster="hero.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
+  <div class="wrap">
+    <div class="nav">
+      <a class="mark" href="#top">MILA D'OPIZ</a>
+      <div class="nav-right">
+        <nav class="nav-links">
+          <a href="#origin" data-i18n="nav1">Herkunft</a>
+          <a href="#ritual" data-i18n="nav2">Die Linie</a>
+          <a href="#house" data-i18n="nav3">Das Haus</a>
+        </nav>
+        <div class="langs" role="group" aria-label="Sprache / Language">
+          <button data-lang="de" aria-pressed="true">DE</button>
+          <button data-lang="en" aria-pressed="false">EN</button>
+          <button data-lang="fr" aria-pressed="false">FR</button>
+          <button data-lang="es" aria-pressed="false">ES</button>
+          <button data-lang="zh" aria-pressed="false">中文</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap hero-body">
+    <div>
+      <p class="eyebrow">Royal Black Pearl</p>
+      <h1 data-i18n-html="h1">Schönheit<br>aus der <em>Tiefe.</em></h1>
+      <p class="lede" data-i18n="lede">Hautpflege mit dem Extrakt der Tahiti-Perlmuschel. Entwickelt und hergestellt in St. Gallen.</p>
+      <a class="cta" href="#ritual" data-i18n="cta1">Die Linie entdecken</a>
+    </div>
+  </div>
+</header>
+
+<section class="trio-facts">
+  <div class="wrap facts">
+    <div class="fact rise"><p class="eyebrow" data-i18n="f1e">Tahiti</p><h3 data-i18n="f1h">Aus dem Pazifik</h3><p data-i18n="f1p">Der Extrakt stammt aus der Schale der schwarzlippigen Perlmuschel.</p></div>
+    <div class="fact rise"><p class="eyebrow" data-i18n="f2e">Upcycling</p><h3 data-i18n="f2h">Nichts geht verloren</h3><p data-i18n="f2p">Verwendet werden Schalen, die bei der Perlenzucht sonst ungenutzt bleiben.</p></div>
+    <div class="fact rise"><p class="eyebrow" data-i18n="f3e">Schweiz</p><h3 data-i18n="f3h">Seit 1938</h3><p data-i18n="f3p">Mila d'Opiz entwickelt und fertigt im eigenen Labor in St. Gallen.</p></div>
+  </div>
+</section>
+
+<section class="band right smile">
+  <img src="smile.jpg" alt="Eine Frau lacht im warmen Abendlicht in die Kamera" loading="lazy">
+  <div class="wrap"><div class="band-txt rise">
+    <h2 data-i18n="b1h">Ein Moment, der Ihnen gehört.</h2>
+    <p data-i18n="b1p">Morgens und abends. Drei Handgriffe, ein gutes Gefühl auf der Haut.</p>
+  </div></div>
+</section>
+
+<section class="origin" id="origin">
+  <div class="wrap origin-grid">
+    <img class="rise" src="pearls.jpg" alt="Schwarze Tahiti-Perlen in einer geöffneten Perlmuschel" loading="lazy">
+    <div class="rise">
+      <p class="eyebrow" data-i18n="oe">The Power of the Black Pearl</p>
+      <h2 data-i18n="oh">Geformt vom Ozean und der Zeit.</h2>
+      <p data-i18n="op1">In den Lagunen von Tahiti wächst die schwarzlippige Perlmuschel heran. Aus ihrer Schale gewinnt Mila d'Opiz einen Extrakt.</p>
+      <p data-i18n="op2">Er ist reich an Mineralstoffen und das Herz der ganzen Linie.</p>
+      <div class="minerals"><span data-i18n="m1">Kalzium</span><span data-i18n="m2">Magnesium</span><span data-i18n="m3">Zink</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="ritual" id="ritual">
+  <div class="wrap">
+    <div class="ritual-head">
+      <h2 data-i18n="rh">Drei Schritte. Ein Ritual.</h2>
+      <p data-i18n="rp">Die Linie besteht aus drei Produkten, die aufeinander abgestimmt sind.</p>
+    </div>
+    <div class="steps">
+      <div class="step rise"><div class="num">1</div><h3>Divine Serum</h3><p class="size">30 ml</p><p data-i18n="s1p">Leichte Textur, die schnell einzieht. Spendet Feuchtigkeit und bereitet die Haut vor.</p><p class="when" data-i18n="s1w">Zuerst, auf die gereinigte Haut.</p></div>
+      <div class="step rise"><div class="num">2</div><h3>Imperial Eye Cream</h3><p class="size">15 ml</p><p data-i18n="s2p">Zarte Pflege für die Augenpartie. Spendet Feuchtigkeit und fühlt sich angenehm leicht an.</p><p class="when" data-i18n="s2w">Nach dem Serum, rund um die Augen.</p></div>
+      <div class="step rise"><div class="num">3</div><h3>Majesty Cream</h3><p class="size">50 ml</p><p data-i18n="s3p">Reichhaltige Creme mit weicher Textur. Spendet Feuchtigkeit und unterstützt die Hautbarriere.</p><p class="when" data-i18n="s3w">Zum Schluss, morgens und abends.</p></div>
+    </div>
+    <div class="products">
+      <figure class="rise"><img src="jar.jpg" alt="Schwarze Kugel mit der Aufschrift Royal Black Pearl" loading="lazy"><figcaption>Majesty Cream</figcaption></figure>
+      <figure class="rise"><img src="trio.jpg" alt="Drei schwarze Spender der Linie Royal Black Pearl" loading="lazy"><figcaption data-i18n="pc2">Die Linie</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="texture">
+  <img src="serum.jpg" alt="Klares Serum fliesst von einem Spatel" loading="lazy">
+  <div class="wrap rise">
+    <h2 data-i18n="th">Luxus, den man spürt.</h2>
+    <p data-i18n="tp">Wertvolle Rohstoffe, sorgfältig verarbeitet. Ein Pflegeerlebnis, das bleibt.</p>
+  </div>
+</section>
+
+<section class="together">
+  <div class="wrap">
+    <h2 class="together-head rise" data-i18n="gh">Für Frauen. Und für Männer.</h2>
+    <div class="together-grid">
+      <figure class="rise"><img src="man.jpg" alt="Ein Mann mit grauem Haar lacht im Abendlicht" loading="lazy"><figcaption data-i18n="g0">Auch für ihn.</figcaption></figure>
+      <figure class="rise"><img src="pair.jpg" alt="Ein Paar in weissen Bademänteln lacht gemeinsam im Morgenlicht" loading="lazy"><figcaption data-i18n="g1">Ein guter Morgen. Zu zweit.</figcaption></figure>
+      <figure class="rise"><img src="friends.jpg" alt="Drei Frauen verschiedener Generationen lachen zusammen" loading="lazy"><figcaption data-i18n="g2">Was man gern weiterempfiehlt.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="house" id="house">
+  <img src="palm.jpg" alt="Sonnenuntergang über dem Meer mit Palmwedeln" loading="lazy">
+  <div class="wrap">
+    <div class="year rise">1938</div>
+    <h2 class="rise" data-i18n="hh">Ein Haus. Vier Generationen.</h2>
+    <p class="rise" data-i18n="hp1">Mila d'Opiz wurde 1938 in St. Gallen gegründet und ist bis heute in Familienhand.</p>
+    <p class="rise" data-i18n="hp2">Royal Black Pearl ist das jüngste Kapitel dieser Geschichte.</p>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="wrap shop-grid">
+    <div class="rise">
+      <h2 data-i18n="sh">Die Linie im Überblick.</h2>
+      <p data-i18n="sp">Einzeln oder als Ritual. Für unterwegs gibt es alle drei als Miniaturen.</p>
+      <div class="shop-foot">
+        <span class="cta soon" data-i18n="soon">Shop öffnet zum Start</span>
+      </div>
+    </div>
+    <div class="rows rise">
+      <div class="row"><b>Divine Serum</b><span>30 ml · <i data-i18n="price">Preis legt Mila d'Opiz fest</i></span></div>
+      <div class="row"><b>Imperial Eye Cream</b><span>15 ml · <i data-i18n="price">Preis legt Mila d'Opiz fest</i></span></div>
+      <div class="row"><b>Majesty Cream</b><span>50 ml · <i data-i18n="price">Preis legt Mila d'Opiz fest</i></span></div>
+      <div class="row"><b>Luxury Miniatures</b><span>3 × 5 ml · <i data-i18n="price">Preis legt Mila d'Opiz fest</i></span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="mark" href="#top">MILA D'OPIZ</a>
+    <p data-i18n="foot">Diese Seite ist ein Gestaltungsvorschlag von Tomstone Company TV zur Besprechung mit Mila d'Opiz. Namen, Angaben und Produktbilder stammen aus den Unterlagen der Marke und müssen vor jeder Veröffentlichung von Mila d'Opiz bestätigt und freigegeben werden. Die Fotos mit Menschen und der Film am Anfang sind Beispielbilder.</p>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+const EN={
+preview:"Draft by Tomstone Company TV. Not the official Mila d'Opiz website. Nothing can be ordered here.",
+nav1:"Origin",nav2:"The line",nav3:"The house",
+h1:"Beauty<br>from the <em>deep.</em>",
+lede:"Skincare with the extract of the Tahitian pearl oyster. Developed and made in St. Gallen, Switzerland.",
+cta1:"Discover the line",
+f1e:"Tahiti",f1h:"From the Pacific",f1p:"The extract comes from the shell of the black-lipped pearl oyster.",
+f2e:"Upcycling",f2h:"Nothing is wasted",f2p:"It uses shells that would otherwise be left over from pearl farming.",
+f3e:"Switzerland",f3h:"Since 1938",f3p:"Mila d'Opiz develops and produces in its own laboratory in St. Gallen.",
+b1h:"A moment that is yours.",b1p:"Morning and evening. Three simple steps, a good feeling on your skin.",
+oe:"The Power of the Black Pearl",oh:"Shaped by the ocean and by time.",
+op1:"The black-lipped pearl oyster grows in the lagoons of Tahiti. From its shell, Mila d'Opiz obtains an extract.",
+op2:"It is rich in minerals and the heart of the whole line.",
+m1:"Calcium",m2:"Magnesium",m3:"Zinc",
+rh:"Three steps. One ritual.",rp:"The line consists of three products made to work together.",
+s1p:"A light texture that absorbs quickly. Hydrates and prepares the skin.",s1w:"First, on cleansed skin.",
+s2p:"Gentle care for the eye area. Hydrates and feels pleasantly light.",s2w:"After the serum, around the eyes.",
+s3p:"A rich cream with a soft texture. Hydrates and supports the skin barrier.",s3w:"Last, morning and evening.",
+pc2:"The line",
+th:"Luxury you can feel.",tp:"Precious raw materials, carefully crafted. A ritual you will remember.",
+gh:"For women. And for men.",g0:"For him, too.",g1:"A good morning. Together.",g2:"What you love to recommend.",
+hh:"One house. Four generations.",
+hp1:"Mila d'Opiz was founded in St. Gallen in 1938 and is still family-owned today.",
+hp2:"Royal Black Pearl is the newest chapter of that story.",
+sh:"The line at a glance.",sp:"One by one or as a ritual. For travel, all three come as miniatures.",
+soon:"Shop opens at launch",price:"Price set by Mila d'Opiz",
+foot:"This page is a design proposal by Tomstone Company TV for discussion with Mila d'Opiz. Names, details and product images come from the brand's own material and must be confirmed and approved by Mila d'Opiz before any publication. The photographs of people and the opening film are illustrative."
+};
+const FR={
+preview:"Projet de Tomstone Company TV. Ce n'est pas le site officiel de Mila d'Opiz. Aucune commande n'est possible ici.",
+nav1:"Origine",nav2:"La ligne",nav3:"La maison",
+h1:"La beauté<br>des <em>profondeurs.</em>",
+lede:"Des soins à l'extrait d'huître perlière de Tahiti. Développés et fabriqués à Saint-Gall, en Suisse.",
+cta1:"Découvrir la ligne",
+f1e:"Tahiti",f1h:"Venu du Pacifique",f1p:"L'extrait provient de la coquille de l'huître perlière à lèvres noires.",
+f2e:"Upcycling",f2h:"Rien ne se perd",f2p:"Il utilise des coquilles qui resteraient sinon inutilisées après la culture des perles.",
+f3e:"Suisse",f3h:"Depuis 1938",f3p:"Mila d'Opiz développe et fabrique dans son propre laboratoire à Saint-Gall.",
+b1h:"Un moment rien qu'à vous.",b1p:"Matin et soir. Trois gestes simples, une belle sensation sur la peau.",
+oe:"The Power of the Black Pearl",oh:"Façonnée par l'océan et le temps.",
+op1:"L'huître perlière à lèvres noires grandit dans les lagons de Tahiti. De sa coquille, Mila d'Opiz tire un extrait.",
+op2:"Il est riche en minéraux et constitue le cœur de toute la ligne.",
+m1:"Calcium",m2:"Magnésium",m3:"Zinc",
+rh:"Trois gestes. Un rituel.",rp:"La ligne se compose de trois produits conçus pour aller ensemble.",
+s1p:"Une texture légère, vite absorbée. Hydrate et prépare la peau.",s1w:"En premier, sur une peau nettoyée.",
+s2p:"Un soin délicat pour le contour des yeux. Hydrate et reste agréablement léger.",s2w:"Après le sérum, autour des yeux.",
+s3p:"Une crème riche à la texture douce. Hydrate et soutient la barrière cutanée.",s3w:"Pour finir, matin et soir.",
+pc2:"La ligne",
+th:"Un luxe qui se ressent.",tp:"Des matières premières précieuses, travaillées avec soin. Un rituel dont on se souvient.",
+gh:"Pour elle. Et pour lui.",g0:"Pour lui aussi.",g1:"Un beau matin. À deux.",g2:"Ce que l'on recommande volontiers.",
+hh:"Une maison. Quatre générations.",
+hp1:"Mila d'Opiz a été fondée à Saint-Gall en 1938 et reste aujourd'hui une entreprise familiale.",
+hp2:"Royal Black Pearl est le dernier chapitre de cette histoire.",
+sh:"La ligne en un coup d'œil.",sp:"À l'unité ou en rituel. Pour le voyage, les trois existent en miniatures.",
+soon:"Ouverture de la boutique au lancement",price:"Prix fixé par Mila d'Opiz",
+foot:"Cette page est une proposition de design de Tomstone Company TV, destinée à être discutée avec Mila d'Opiz. Les noms, indications et images de produits proviennent des documents de la marque et doivent être confirmés et approuvés par Mila d'Opiz avant toute publication. Les photos de personnes et le film d'ouverture sont des images d'illustration."
+};
+const ES={
+preview:"Borrador de Tomstone Company TV. No es la web oficial de Mila d'Opiz. Aquí no se puede comprar nada.",
+nav1:"Origen",nav2:"La línea",nav3:"La casa",
+h1:"Belleza<br>de las <em>profundidades.</em>",
+lede:"Cuidado de la piel con extracto de la ostra perlera de Tahití. Desarrollado y elaborado en San Galo, Suiza.",
+cta1:"Descubrir la línea",
+f1e:"Tahití",f1h:"Del Pacífico",f1p:"El extracto procede de la concha de la ostra perlera de labios negros.",
+f2e:"Upcycling",f2h:"Nada se pierde",f2p:"Se aprovechan conchas que de otro modo quedarían sin uso tras el cultivo de perlas.",
+f3e:"Suiza",f3h:"Desde 1938",f3p:"Mila d'Opiz desarrolla y elabora en su propio laboratorio de San Galo.",
+b1h:"Un momento solo para usted.",b1p:"Mañana y noche. Tres gestos sencillos, una sensación agradable en la piel.",
+oe:"The Power of the Black Pearl",oh:"Moldeada por el océano y el tiempo.",
+op1:"La ostra perlera de labios negros crece en las lagunas de Tahití. De su concha, Mila d'Opiz obtiene un extracto.",
+op2:"Es rico en minerales y el corazón de toda la línea.",
+m1:"Calcio",m2:"Magnesio",m3:"Zinc",
+rh:"Tres pasos. Un ritual.",rp:"La línea consta de tres productos pensados para usarse juntos.",
+s1p:"Textura ligera que se absorbe rápido. Hidrata y prepara la piel.",s1w:"Primero, sobre la piel limpia.",
+s2p:"Cuidado delicado para el contorno de ojos. Hidrata y se siente agradablemente ligero.",s2w:"Después del sérum, alrededor de los ojos.",
+s3p:"Crema rica de textura suave. Hidrata y refuerza la barrera de la piel.",s3w:"Por último, mañana y noche.",
+pc2:"La línea",
+th:"Un lujo que se siente.",tp:"Materias primas valiosas, trabajadas con cuidado. Un ritual que se recuerda.",
+gh:"Para ella. Y para él.",g0:"También para él.",g1:"Una buena mañana. Juntos.",g2:"Lo que se recomienda con gusto.",
+hh:"Una casa. Cuatro generaciones.",
+hp1:"Mila d'Opiz se fundó en San Galo en 1938 y sigue siendo una empresa familiar.",
+hp2:"Royal Black Pearl es el capítulo más reciente de esta historia.",
+sh:"La línea de un vistazo.",sp:"Por separado o como ritual. Para viajar, los tres existen en miniatura.",
+soon:"La tienda abre con el lanzamiento",price:"Precio fijado por Mila d'Opiz",
+foot:"Esta página es una propuesta de diseño de Tomstone Company TV para comentarla con Mila d'Opiz. Los nombres, datos e imágenes de producto proceden del material de la marca y deben ser confirmados y aprobados por Mila d'Opiz antes de cualquier publicación. Las fotos de personas y el vídeo inicial son imágenes de ejemplo."
+};
+const ZH={
+preview:"Tomstone Company TV 设计草案。并非 Mila d'Opiz 官方网站。此页面无法下单。",
+nav1:"源起",nav2:"系列",nav3:"品牌",
+h1:"源自深海<br>的<em>美</em>",
+lede:"蕴含大溪地珍珠贝萃取精华的护肤系列。于瑞士圣加仑研发并制造。",
+cta1:"探索系列",
+f1e:"大溪地",f1h:"来自太平洋",f1p:"萃取精华取自黑蝶珍珠贝的贝壳。",
+f2e:"升级再造",f2h:"物尽其用",f2p:"所用贝壳原本会在珍珠养殖后被闲置。",
+f3e:"瑞士",f3h:"始于1938年",f3p:"Mila d'Opiz 在圣加仑的自有实验室研发并生产。",
+b1h:"属于您的片刻。",b1p:"早晚各一次。简单三步，肌肤感觉舒适。",
+oe:"The Power of the Black Pearl",oh:"海洋与时光的造就。",
+op1:"黑蝶珍珠贝生长于大溪地的潟湖之中。Mila d'Opiz 从其贝壳中提取萃取精华。",
+op2:"它富含矿物质，是整个系列的核心。",
+m1:"钙",m2:"镁",m3:"锌",
+rh:"三个步骤，一场仪式。",rp:"系列由三款相互搭配的产品组成。",
+s1p:"质地轻盈，迅速吸收。为肌肤补水，做好后续准备。",s1w:"第一步，用于洁净后的肌肤。",
+s2p:"温和呵护眼周肌肤。补水滋润，触感轻盈舒适。",s2w:"精华之后，涂抹于眼周。",
+s3p:"质地柔润的滋养面霜。补水并呵护肌肤屏障。",s3w:"最后一步，早晚使用。",
+pc2:"系列全貌",
+th:"可以感受的奢华。",tp:"珍贵原料，悉心制作。令人难忘的护肤体验。",
+gh:"为她，也为他。",g0:"同样适合他。",g1:"美好的清晨，两人共享。",g2:"值得推荐给身边的人。",
+hh:"一个品牌，四代传承。",
+hp1:"Mila d'Opiz 于1938年创立于瑞士圣加仑，至今仍为家族企业。",
+hp2:"Royal Black Pearl 是这段故事的最新篇章。",
+sh:"系列一览。",sp:"可单独选用，也可组成完整仪式。另有三款旅行装。",
+soon:"商店将于上线时开放",price:"价格由 Mila d'Opiz 确定",
+foot:"本页面为 Tomstone Company TV 的设计提案，供与 Mila d'Opiz 讨论之用。名称、信息及产品图片均来自品牌资料，在任何发布之前须经 Mila d'Opiz 确认并批准。人物照片及开场影片仅为示意图。"
+};
+const DE={};
+document.querySelectorAll('[data-i18n]').forEach(el=>{DE[el.dataset.i18n]=el.textContent;});
+document.querySelectorAll('[data-i18n-html]').forEach(el=>{DE[el.dataset.i18nHtml]=el.innerHTML;});
+function setLang(l){
+  const d=({en:EN,fr:FR,es:ES,zh:ZH})[l]||DE;document.documentElement.lang=l;document.body.classList.toggle('zh',l==='zh');
+  document.querySelectorAll('[data-i18n]').forEach(el=>{el.textContent=d[el.dataset.i18n];});
+  document.querySelectorAll('[data-i18n-html]').forEach(el=>{el.innerHTML=d[el.dataset.i18nHtml];});
+  document.querySelectorAll('.langs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===l)));
+}
+document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+
+// Film: startet das Handy ihn nicht von selbst, kommt das bewegte Bild. Nie ein Play-Zeichen.
+document.querySelectorAll('video').forEach(function(v){
+  var done=false;
+  function bild(){if(done||!v.paused)return;done=true;var i=new Image();i.className=v.className;i.alt='';i.src='hero.webp';v.parentNode.replaceChild(i,v);}
+  var p=v.play();if(p&&p.catch){p.catch(bild);}setTimeout(bild,1800);
+});
+function los(){document.querySelectorAll('video').forEach(function(v){if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){});}});}
+['touchstart','scroll','click'].forEach(function(e){window.addEventListener(e,los,{passive:true});});
+
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!rm&&'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('wait');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rise').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.classList.add('wait');io.observe(el);}});
+}
+</script>
+</body>
+</html>
