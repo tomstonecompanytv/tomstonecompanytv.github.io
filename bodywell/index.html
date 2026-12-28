@@ -34,8 +34,8 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset
 
 /* hero */
 .hero{position:relative;min-height:min(92vh,880px);display:flex;flex-direction:column;color:var(--ink);overflow:hidden;background:#f3ead9}
-.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.93) 0,rgba(255,255,255,.8) 30%,rgba(255,255,255,0) 62%),linear-gradient(180deg,rgba(255,255,255,.55) 0,rgba(255,255,255,0) 22%)}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.9) 0,rgba(255,255,255,.7) 28%,rgba(255,255,255,0) 54%),linear-gradient(180deg,rgba(255,255,255,.55) 0,rgba(255,255,255,0) 22%)}
 .hero > .wrap{position:relative;z-index:2;width:100%}
 .nav{display:flex;align-items:center;justify-content:space-between;padding-block:22px}
 .mark{font-family:var(--display);font-weight:800;font-size:1.7rem;letter-spacing:-.03em;text-decoration:none}
@@ -47,7 +47,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset
 .langs button{font:600 13px var(--body);border:0;background:none;color:var(--ink);padding:7px 12px;border-radius:999px;cursor:pointer}
 .langs button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .hero-body{flex:1;display:flex;align-items:center;padding-block:40px 90px}
-.hero-body h1{margin-bottom:28px;max-width:8.5ch}
+.hero-body h1{margin-bottom:28px;max-width:10ch;font-size:clamp(3.1rem,7vw,6.4rem)}
 .lede{font-size:clamp(1.15rem,1.7vw,1.45rem);max-width:30ch;margin-bottom:36px;color:#1d4350}
 .cta{display:inline-block;background:var(--ink);color:#fff;font:600 18px var(--body);padding:18px 32px;border-radius:999px;text-decoration:none;border:0}
 .cta:hover{background:#17414f}
@@ -92,6 +92,10 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset
 .pods .wrap{position:relative;z-index:2;width:100%;display:flex;justify-content:flex-end}
 .pods-txt{max-width:400px;color:#fff;padding-block:80px}
 .pods-txt p{margin-top:18px;font-size:1.15rem;color:#eef5f7}
+.pods.him{margin-top:60px;background:#dfe9d8}
+.pods.him img{left:0;width:100%;object-position:80% 30%}
+.pods.him::after{background:linear-gradient(90deg,rgba(15,46,58,.78) 0,rgba(15,46,58,.4) 40%,rgba(15,46,58,0) 66%)}
+.pods.him .wrap{justify-content:flex-start}
 /* proof */
 .proof{margin-top:0;background:var(--sky);padding-block:110px}
 .proof-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
@@ -142,7 +146,7 @@ footer p{font-size:15px;color:#b9cdd5;max-width:60ch;margin-top:14px}
   body{font-size:18px}
   .nav-links{display:none}
   .hero{min-height:880px}
-  .hero video,.hero .poster{object-position:52% 50%;top:auto;height:42%}
+  .hero video,.hero .poster{object-position:66% 30%;top:auto;height:42%}
   .hero{background:#fff}
   .hero::after{background:linear-gradient(180deg,#fff 0,#fff 58%,rgba(255,255,255,0) 66%)}
   .hero-body{align-items:flex-start;padding-block:26px 380px}
@@ -158,7 +162,8 @@ footer p{font-size:15px;color:#b9cdd5;max-width:60ch;margin-top:14px}
   .proof{padding-block:80px}
   .pods{margin-top:80px;min-height:560px;align-items:flex-end}
   .pods img{left:0;width:100%;object-position:38% 30%}
-  .pods::after{background:linear-gradient(0deg,rgba(15,46,58,.85) 0,rgba(15,46,58,0) 60%)}
+  .pods.him img{object-position:78% 20%}
+  .pods.him::after,.pods::after{background:linear-gradient(0deg,rgba(15,46,58,.85) 0,rgba(15,46,58,0) 60%)}
   .pods-txt{padding-block:40px}
   .proof-grid,.packs-top{grid-template-columns:1fr;gap:40px}
   .story .wrap{padding-block:100px}
@@ -180,8 +185,8 @@ footer p{font-size:15px;color:#b9cdd5;max-width:60ch;margin-top:14px}
 <div class="preview"><div class="wrap" data-i18n="preview">Design preview by Tomstone Company TV. Not the official Bodywell website. Nothing can be ordered here.</div></div>
 
 <header class="hero" id="top">
-  <img class="poster" src="hero.jpg" alt="">
-  <video autoplay muted loop playsinline poster="hero.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
+  <img class="poster" src="face.jpg" alt="A smiling woman in morning sun holding her phone to her ear, a small chip on its back">
+  <video autoplay muted loop playsinline poster="face.jpg" aria-hidden="true"><source src="face.mp4" type="video/mp4"></video>
   <div class="wrap">
     <div class="nav">
       <a class="mark" href="#top">Bodywell</a>
@@ -201,7 +206,7 @@ footer p{font-size:15px;color:#b9cdd5;max-width:60ch;margin-top:14px}
   </div>
   <div class="wrap hero-body">
     <div>
-      <h1 data-i18n="h1">Good morning, phone.</h1>
+      <h1 data-i18n="h1">Feels good to be close.</h1>
       <p class="lede" data-i18n="lede">One small chip on the back of your device. Developed in Switzerland, with you from the first message to the last call.</p>
       <a class="cta" href="#packs" data-i18n="cta1">Choose your pack</a>
     </div>
@@ -223,6 +228,14 @@ footer p{font-size:15px;color:#b9cdd5;max-width:60ch;margin-top:14px}
     <div class="fact rise"><h3 data-i18n="f2h">Tested by an outside lab</h3><p data-i18n="f2p">Measured in an FCC-certified laboratory in the United States. The reports are public.</p></div>
     <div class="fact rise"><h3 data-i18n="f3h">On in ten seconds</h3><p data-i18n="f3p">Peel, press, done. Your device works exactly as before, with or without a case.</p></div>
   </div>
+</section>
+
+<section class="pods him">
+  <img src="him.jpg" alt="A smiling man on a sunny terrace holding his phone, a small chip on its back" loading="lazy">
+  <div class="wrap"><div class="pods-txt rise">
+    <h2 data-i18n="himh">Stay close. Feel good.</h2>
+    <p data-i18n="himp">Your phone is with you all day. Bodywell is made for exactly that.</p>
+  </div></div>
 </section>
 
 <section class="day" id="day">
@@ -304,10 +317,10 @@ const T={
 de:{
 preview:"Design-Vorschau von Tomstone Company TV. Nicht die offizielle Bodywell-Website. Hier kann nichts bestellt werden.",
 nav1:"Produkte",nav2:"Tests",nav3:"Geschichte",
-h1:"Guten Morgen, Handy.",
+h1:"Nähe, die sich gut anfühlt.",
 lede:"Ein kleiner Chip auf der Rückseite Ihres Geräts. In der Schweiz entwickelt, dabei vom ersten Gruss bis zum letzten Anruf.",
 cta1:"Paket wählen",
-podsh:"Auch für Ihre Kopfhörer.",podsp:"BioPods sind für kabellose Kopfhörer gemacht. Einer aufs Etui, und er ist dabei, wo immer Sie hören.",
+himh:"Ganz nah. Ganz gut.",himp:"Ihr Handy ist den ganzen Tag bei Ihnen. Genau dafür ist Bodywell gemacht.",podsh:"Auch für Ihre Kopfhörer.",podsp:"BioPods sind für kabellose Kopfhörer gemacht. Einer aufs Etui, und er ist dabei, wo immer Sie hören.",
 stageh:"So klein, dass man ihn vergisst.",stagep:"Dünner als eine Münze. Er sitzt auf der Rückseite Ihres Handys, unter jeder Hülle, und bleibt dort.",
 f1h:"Schweizerisch seit 1971",f1p:"Bodywell hat seine Wurzeln in der Schweiz. Dort wird der Chip entwickelt und gefertigt.",
 f2h:"Extern im Labor getestet",f2p:"Gemessen in einem FCC-zertifizierten Labor in den USA. Die Berichte sind öffentlich.",
@@ -334,10 +347,10 @@ foot:"Diese Seite ist ein Gestaltungsvorschlag von Tomstone Company TV zur Bespr
 fr:{
 preview:"Aperçu de design par Tomstone Company TV. Ce n'est pas le site officiel de Bodywell. Aucune commande n'est possible ici.",
 nav1:"Produits",nav2:"Tests",nav3:"Notre histoire",
-h1:"Bonjour, téléphone.",
+h1:"Le plaisir d'être proche.",
 lede:"Une petite puce au dos de votre appareil. Développée en Suisse, présente du premier message au dernier appel.",
 cta1:"Choisir un pack",
-podsh:"Pour vos écouteurs aussi.",podsp:"Les BioPods sont faits pour les écouteurs sans fil. Un sur le boîtier, et il vous suit partout où vous écoutez.",
+himh:"Tout près. Tout bien.",himp:"Votre téléphone vous accompagne toute la journée. Bodywell est fait pour cela.",podsh:"Pour vos écouteurs aussi.",podsp:"Les BioPods sont faits pour les écouteurs sans fil. Un sur le boîtier, et il vous suit partout où vous écoutez.",
 stageh:"Si petite qu'on l'oublie.",stagep:"Plus fine qu'une pièce de monnaie. Elle se pose au dos du téléphone, sous n'importe quelle coque, et y reste.",
 f1h:"Suisse depuis 1971",f1p:"Bodywell a ses racines en Suisse. La puce y est développée et fabriquée.",
 f2h:"Testée par un laboratoire externe",f2p:"Mesurée dans un laboratoire certifié FCC aux États-Unis. Les rapports sont publics.",
