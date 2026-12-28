@@ -57,9 +57,12 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .hero .hbild{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 24px 60px rgba(120,60,20,.18)}
 .hero .hwechsel{position:relative;width:100%;aspect-ratio:4/5;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(120,60,20,.18)}
 .hero .hwechsel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.hero .hwechsel .zwei{opacity:0;animation:wechsel 12s ease-in-out infinite}
-@keyframes wechsel{0%,38%{opacity:0}50%,88%{opacity:1}100%{opacity:0}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:34px}}
+.hero .hwechsel img{animation:zug 14s ease-in-out infinite alternate}
+.hero .hwechsel .zwei{opacity:0;animation:wechsel 7s ease-in-out infinite,zug 14s ease-in-out infinite alternate}
+@keyframes wechsel{0%,36%{opacity:0}50%,86%{opacity:1}100%{opacity:0}}
+@keyframes zug{from{transform:scale(1)}to{transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.hero .hwechsel .zwei{animation:wechsel 7s ease-in-out infinite!important}}
+@media(max-width:860px){.hero{padding:22px 0 56px}.hero .wrap{grid-template-columns:1fr;gap:26px}.hero .hwechsel{order:-1;aspect-ratio:1/1}}
 </style>
 <header class="hero" id="oben">
   <div class="wrap">
@@ -308,6 +311,7 @@ footer small{display:block;margin:18px auto 0;font-size:13px;opacity:.8;max-widt
 (function(){var b=document.getElementById('hoer'),a=document.getElementById('stimme');if(!b||!a)return;
 fetch(a.getAttribute('src'),{method:'HEAD'}).then(function(r){if(r.ok)b.hidden=false}).catch(function(){});
 function set(on){b.setAttribute('aria-pressed',on?'true':'false');b.querySelector('.tx').textContent=on?'Pause':'Anhören'}
+var vf=document.querySelector('.anw video');function los(){if(vf&&vf.paused){vf.play().catch(function(){})}}['touchstart','scroll','click'].forEach(function(e){window.addEventListener(e,los,{passive:true})});
 b.addEventListener('click',function(){if(a.paused){a.play().then(function(){set(true)}).catch(function(){})}else{a.pause();set(false)}});
 a.addEventListener('ended',function(){a.currentTime=0;set(false)});})();
 </script>
