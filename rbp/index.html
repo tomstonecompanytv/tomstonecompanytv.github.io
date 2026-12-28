@@ -34,7 +34,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset
 
 /* hero */
 .hero{position:relative;min-height:min(94vh,900px);display:flex;flex-direction:column;overflow:hidden;background:#bfe3e6;color:var(--ink)}
-.hero .film{position:absolute;top:0;left:0;width:116%;max-width:none;height:100%;object-fit:cover;object-position:50% 60%}
+.hero .film{position:absolute;top:0;left:0;width:116%;max-width:none;height:100%;object-fit:cover;object-position:50% 60%;background:url(hero.jpg) 50% 60%/cover no-repeat}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(251,247,241,.92) 0,rgba(251,247,241,.62) 30%,rgba(251,247,241,0) 56%),linear-gradient(180deg,rgba(251,247,241,.7) 0,rgba(251,247,241,0) 20%)}
 .hero>.wrap{position:relative;z-index:2;width:100%}
 .nav{display:flex;align-items:center;justify-content:space-between;padding-block:24px;gap:20px}
@@ -152,7 +152,7 @@ footer p{font-size:15px;color:#bdb3aa;max-width:62ch;margin-top:16px}
   .nav{flex-wrap:wrap;row-gap:14px}
   .langs button{padding:8px 10px}
   .hero{min-height:860px;background:var(--paper)}
-  .hero .film{top:auto;bottom:0;width:100%;height:46%;object-position:60% 62%}
+  .hero .film{top:auto;bottom:0;width:100%;height:46%;object-position:60% 62%;background-position:60% 62%}
   .hero::after{background:linear-gradient(180deg,var(--paper) 0,var(--paper) 53%,rgba(251,247,241,0) 62%)}
   .hero-body{align-items:flex-start;padding-block:20px 420px}
   .trio-facts{padding-block:70px 60px}
@@ -193,7 +193,7 @@ footer p{font-size:15px;color:#bdb3aa;max-width:62ch;margin-top:16px}
 <div class="preview"><div class="wrap" data-i18n="preview">Entwurf von Tomstone Company TV. Nicht die offizielle Seite von Mila d'Opiz. Hier kann nichts bestellt werden.</div></div>
 
 <header class="hero" id="top">
-  <video class="film" autoplay muted loop playsinline poster="hero.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
+  <img class="film" src="hero.webp" alt="" aria-hidden="true">
   <div class="wrap">
     <div class="nav">
       <a class="mark" href="#top">MILA D'OPIZ</a>
@@ -449,14 +449,13 @@ function setLang(l){
 }
 document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
 
-// Film: startet das Handy ihn nicht von selbst, kommt das bewegte Bild. Nie ein Play-Zeichen.
-document.querySelectorAll('video').forEach(function(v){
-  var done=false;
-  function bild(){if(done||!v.paused)return;done=true;var i=new Image();i.className=v.className;i.alt='';i.src='hero.webp';v.parentNode.replaceChild(i,v);}
-  var p=v.play();if(p&&p.catch){p.catch(bild);}setTimeout(bild,1800);
-});
-function los(){document.querySelectorAll('video').forEach(function(v){if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){});}});}
-['touchstart','scroll','click'].forEach(function(e){window.addEventListener(e,los,{passive:true});});
+// Film: am Handy laeuft immer das bewegte Bild (nie ein Play-Zeichen). Am Laptop kommt der Film erst, wenn er wirklich laeuft.
+if(matchMedia('(hover:hover) and (pointer:fine) and (min-width:901px)').matches){
+  var bild=document.querySelector('.hero .film'),v=document.createElement('video');
+  v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.className='film';v.setAttribute('aria-hidden','true');v.src='hero.mp4';
+  v.addEventListener('playing',function(){if(bild.parentNode)bild.parentNode.replaceChild(v,bild);},{once:true});
+  var p=v.play();if(p&&p.catch)p.catch(function(){});
+}
 
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!rm&&'IntersectionObserver' in window){
