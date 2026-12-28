@@ -55,6 +55,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .hero .cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
 .hero .cta a.more{font-weight:700;color:var(--ink);border-bottom:2px solid var(--cu2)}
 .hero .hbild{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 24px 60px rgba(120,60,20,.18)}
+.hero .hfilm{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:28px;box-shadow:0 24px 60px rgba(120,60,20,.18);background:#f3e6d8}
 .hero .hwechsel{position:relative;width:100%;aspect-ratio:4/5;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(120,60,20,.18)}
 .hero .hwechsel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .hero .hwechsel img{animation:zug 14s ease-in-out infinite alternate}
@@ -62,7 +63,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 @keyframes wechsel{0%,36%{opacity:0}50%,86%{opacity:1}100%{opacity:0}}
 @keyframes zug{from{transform:scale(1)}to{transform:scale(1.08)}}
 @media (prefers-reduced-motion:reduce){.hero .hwechsel .zwei{animation:wechsel 7s ease-in-out infinite!important}}
-@media(max-width:860px){.hero{padding:22px 0 56px}.hero .wrap{grid-template-columns:1fr;gap:26px}.hero .hwechsel{order:-1;aspect-ratio:1/1}}
+@media(max-width:860px){.hero{padding:22px 0 56px}.hero .wrap{grid-template-columns:1fr;gap:26px}.hero .hfilm{order:-1;aspect-ratio:1/1}}
 </style>
 <header class="hero" id="oben">
   <div class="wrap">
@@ -73,7 +74,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
       <p class="lead"><b>40 Tropfen</b> in ein Glas Wasser. Jeden Morgen, in zehn Sekunden. Das Gold der Birke, aus der Kälte des Nordens.</p>
       <div class="cta"><a class="btn" href="#flasche">Zur Flasche</a><a class="more" href="#nutzen">Was bringt es mir?</a></div>
     </div>
-    <div class="hwechsel"><img src="blick-frau.jpg" alt="Eine Frau schaut mit einem warmen Lächeln in die Kamera und hält ein Glas Wasser, helles Morgenlicht"><img class="zwei" src="blick-mann.jpg" alt="Ein Mann schaut mit einem offenen Lächeln in die Kamera und hält ein Glas Wasser, helles Morgenlicht"></div>
+    <video class="hfilm" src="hero.mp4" poster="blick-frau.jpg" autoplay muted loop playsinline preload="auto" aria-label="Kurzfilm: Eine Frau und ein Mann lächeln mit einem Glas Wasser, goldene Tropfen fallen aus der Pipette ins Glas, die Flasche Siba Chaga steht im Morgenlicht"></video>
   </div>
 </header>
 
@@ -311,7 +312,7 @@ footer small{display:block;margin:18px auto 0;font-size:13px;opacity:.8;max-widt
 (function(){var b=document.getElementById('hoer'),a=document.getElementById('stimme');if(!b||!a)return;
 fetch(a.getAttribute('src'),{method:'HEAD'}).then(function(r){if(r.ok)b.hidden=false}).catch(function(){});
 function set(on){b.setAttribute('aria-pressed',on?'true':'false');b.querySelector('.tx').textContent=on?'Pause':'Anhören'}
-var vf=document.querySelector('.anw video');function los(){if(vf&&vf.paused){vf.play().catch(function(){})}}['touchstart','scroll','click'].forEach(function(e){window.addEventListener(e,los,{passive:true})});
+function los(){document.querySelectorAll('video').forEach(function(v){if(v.paused){v.play().catch(function(){})}})}['touchstart','scroll','click'].forEach(function(e){window.addEventListener(e,los,{passive:true})});
 b.addEventListener('click',function(){if(a.paused){a.play().then(function(){set(true)}).catch(function(){})}else{a.pause();set(false)}});
 a.addEventListener('ended',function(){a.currentTime=0;set(false)});})();
 </script>
