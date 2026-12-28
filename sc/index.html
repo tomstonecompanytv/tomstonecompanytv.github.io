@@ -312,6 +312,8 @@ footer small{display:block;margin:18px auto 0;font-size:13px;opacity:.8;max-widt
 (function(){var b=document.getElementById('hoer'),a=document.getElementById('stimme');if(!b||!a)return;
 fetch(a.getAttribute('src'),{method:'HEAD'}).then(function(r){if(r.ok)b.hidden=false}).catch(function(){});
 function set(on){b.setAttribute('aria-pressed',on?'true':'false');b.querySelector('.tx').textContent=on?'Pause':'Anhören'}
+(function(){var h=document.querySelector('.hfilm');if(!h)return;var done=false;function bild(){if(done||!h.paused)return;done=true;var i=new Image();i.className='hfilm';i.alt=h.getAttribute('aria-label');i.src='hero.webp';h.parentNode.replaceChild(i,h)}
+var p=h.play();if(p&&p.catch){p.catch(bild)}setTimeout(bild,1800)})();
 function los(){document.querySelectorAll('video').forEach(function(v){if(v.paused){v.play().catch(function(){})}})}['touchstart','scroll','click'].forEach(function(e){window.addEventListener(e,los,{passive:true})});
 b.addEventListener('click',function(){if(a.paused){a.play().then(function(){set(true)}).catch(function(){})}else{a.pause();set(false)}});
 a.addEventListener('ended',function(){a.currentTime=0;set(false)});})();
